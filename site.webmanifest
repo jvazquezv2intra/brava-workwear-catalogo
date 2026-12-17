@@ -1,0 +1,9 @@
+{
+  "name": "Brava | Workwear — Catálogo corporativo",
+  "short_name": "Brava Workwear",
+  "icons": [{ "src": "/assets/img/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }],
+  "theme_color": "#0b0b0b",
+  "background_color": "#0b0b0b",
+  "display": "standalone",
+  "start_url": "/"
+}
